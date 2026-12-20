@@ -1,0 +1,15 @@
+node_modules
+dist
+coverage
+.env
+.env.*
+!.env.example
+.git
+.gitignore
+tests
+*.md
+eslint.config.js
+vitest.config.js
+.prettierrc.json
+.prettierignore
+.editorconfig
